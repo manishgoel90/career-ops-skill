@@ -6,6 +6,7 @@
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![Claude Skill](https://img.shields.io/badge/Claude-Skill-D97757)](.claude/skills/aimm-career-ops/SKILL.md)
+[![Website](https://img.shields.io/badge/Website-live-c4552f)](https://manishgoel90.github.io/career-ops-skill/)
 [![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
 
 Stop rewriting your resume from scratch for every application. AIMM Career Ops turns Claude into a career coach, resume writer, and application manager — all grounded in *your* real experience, never invented.

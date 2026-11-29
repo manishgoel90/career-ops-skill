@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AIMM Career Ops — your AI job-search operations team</title>
+<meta name="description" content="A free, open-source Claude skill that scores job fit, tailors your resume, writes cover letters, tracks applications, and preps interviews — using only your real experience.">
+<meta property="og:title" content="AIMM Career Ops">
+<meta property="og:description" content="Your AI job-search operations team, packaged as one Claude skill. Free and MIT-licensed.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🎯</text></svg>">
+<style>
+:root{--bg:#fbfaf7;--fg:#1d1b18;--muted:#5f5a52;--card:#fff;--line:#e7e2d9;--accent:#c4552f;--accent-ink:#fff;--code:#f2eee7}
+@media (prefers-color-scheme:dark){:root{--bg:#141311;--fg:#f1ede6;--muted:#a8a197;--card:#1d1b18;--line:#2f2c27;--accent:#e2774f;--accent-ink:#141311;--code:#25221e}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+a{color:var(--accent)}
+.wrap{max-width:1040px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;padding:20px 0}
+.brand{font-weight:700;text-decoration:none;color:var(--fg)}
+nav a{margin-left:18px;color:var(--muted);text-decoration:none;font-size:15px}
+.hero{padding:64px 0 48px;text-align:center}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:99px;padding:4px 12px;font-size:13px;color:var(--muted);margin-bottom:20px}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.08;margin:0 0 18px;letter-spacing:-.02em}
+h1 span{color:var(--accent)}
+.lead{font-size:clamp(17px,2.2vw,20px);color:var(--muted);max-width:640px;margin:0 auto 32px}
+.btns{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:12px 22px;border-radius:10px;font-weight:600;text-decoration:none;border:1px solid var(--line);color:var(--fg)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+section{padding:48px 0}
+h2{font-size:clamp(24px,3.5vw,32px);margin:0 0 8px;letter-spacing:-.01em}
+.sub{color:var(--muted);margin:0 0 28px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--muted);font-size:15px}
+.ico{font-size:24px;margin-bottom:10px}
+.steps{counter-reset:s;display:grid;grid-template-columns:minmax(0,1fr);gap:16px}
+.step{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px 22px 22px 70px;position:relative}
+.step::before{counter-increment:s;content:counter(s);position:absolute;left:22px;top:20px;width:32px;height:32px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font-weight:700}
+.step h3{margin:0 0 8px;font-size:18px}
+pre{background:var(--code);border-radius:10px;padding:14px 16px;overflow-x:auto;font-size:14px;margin:10px 0 0}
+code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.score{display:flex;gap:24px;align-items:center;flex-wrap:wrap}
+.big{font-size:56px;font-weight:800;color:var(--accent);line-height:1}
+table{width:100%;border-collapse:collapse;font-size:15px}
+td,th{text-align:left;padding:10px 8px;border-bottom:1px solid var(--line)}
+th{color:var(--muted);font-weight:600}
+.tbl{overflow-x:auto}
+.cta{text-align:center;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:48px 20px}
+footer{padding:32px 0 48px;color:var(--muted);font-size:14px;text-align:center}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <a class="brand" href="#">🎯 AIMM Career Ops</a>
+    <nav><a href="#features">Features</a><a href="#start">Get started</a><a href="https://github.com/manishgoel90/career-ops-skill">GitHub</a></nav>
+  </header>
+
+  <div class="hero">
+    <div class="pill">Free · Open source · MIT licensed</div>
+    <h1>Your AI job-search<br><span>operations team</span></h1>
+    <p class="lead">One Claude skill that scores job fit, tailors your resume, writes cover letters, tracks applications, and preps interviews — built only from your real experience, never invented.</p>
+    <div class="btns">
+      <a class="btn primary" href="https://github.com/manishgoel90/career-ops-skill">⭐ Star on GitHub</a>
+      <a class="btn" href="#start">Get started in 2 minutes</a>
+    </div>
+  </div>
+
+  <section id="features">
+    <h2>Everything a job search needs</h2>
+    <p class="sub">Six workflows, one skill. Paste a job description and go.</p>
+    <div class="grid">
+      <div class="card"><div class="ico">🔍</div><h3>Job fit evaluation</h3><p>A 1–10 fit score, your top 3 strengths, honest gaps, and a clear go / no-go call.</p></div>
+      <div class="card"><div class="ico">📝</div><h3>Resume tailoring</h3><p>Your bullets reordered and rephrased to mirror the job's keywords, impact first.</p></div>
+      <div class="card"><div class="ico">✉️</div><h3>Cover letters</h3><p>A tight 3-paragraph letter backed by two real examples from your experience.</p></div>
+      <div class="card"><div class="ico">📊</div><h3>Application tracker</h3><p>Every role in one table: status, next step, and link.</p></div>
+      <div class="card"><div class="ico">🎤</div><h3>Interview prep</h3><p>Likely questions, STAR answers from your real work, and smart questions to ask back.</p></div>
+      <div class="card"><div class="ico">🤝</div><h3>Outreach drafts</h3><p>Short, personalized messages to recruiters and hiring managers. Drafts only — you hit send.</p></div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Truthful by design</h2>
+    <p class="sub">Most AI resume tools pad your experience. This one refuses to. Here's a sample fit evaluation for a fictional candidate:</p>
+    <div class="card">
+      <div class="score"><div class="big">7/10</div><div><strong>Go ✅</strong> — Amazon Account Manager, Acme Brands (sample)<br><span style="color:var(--muted)">Lead with ad-efficiency and content-score wins; add a reporting bullet if true.</span></div></div>
+      <div class="tbl"><table style="margin-top:18px">
+        <tr><th>Requirement</th><th>Evidence from resume</th><th>Match</th></tr>
+        <tr><td>Amazon Advertising</td><td>Sponsored Products, $15K/mo, ACoS 34% → 24%</td><td>✅</td></tr>
+        <tr><td>Catalog optimization</td><td>Content scores 68% → 91%</td><td>✅</td></tr>
+        <tr><td>Client-facing reporting</td><td>Not shown</td><td>⚠️ Gap</td></tr>
+        <tr><td>Amazon DSP</td><td>Not shown</td><td>❌ Gap</td></tr>
+      </table></div>
+      <p style="margin:14px 0 0"><a href="https://github.com/manishgoel90/career-ops-skill/blob/main/examples/fit-evaluation.md">See the full example →</a></p>
+    </div>
+  </section>
+
+  <section id="start">
+    <h2>Get started in 2 minutes</h2>
+    <p class="sub">Works with Claude Code.</p>
+    <div class="steps">
+      <div class="step"><h3>Install the skill</h3>
+<pre><code>git clone https://github.com/manishgoel90/career-ops-skill.git
+cp -r career-ops-skill/.claude/skills/aimm-career-ops ~/.claude/skills/</code></pre></div>
+      <div class="step"><h3>Add your resume</h3><p style="margin:0;color:var(--muted)">Save it as <code>resume.md</code> in your project folder. Keep it out of public repos if it has your contact details.</p></div>
+      <div class="step"><h3>Ask Claude</h3>
+<pre><code>Evaluate my fit for this job: &lt;paste JD&gt;
+Tailor my resume for Acme Corp's Account Manager role
+Prep me for my interview tomorrow</code></pre></div>
+    </div>
+  </section>
+
+  <section>
+    <div class="cta">
+      <h2>Built by AIMM Consulting LLP</h2>
+      <p class="sub" style="margin-bottom:24px">Want a custom career-ops setup for your team, bootcamp, or placement cell?</p>
+      <div class="btns">
+        <a class="btn primary" href="mailto:info@aimmconsulting.in">📧 info@aimmconsulting.in</a>
+        <a class="btn" href="https://github.com/manishgoel90/career-ops-skill">View on GitHub</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>MIT © 2026 AIMM Consulting LLP · <a href="https://github.com/manishgoel90/career-ops-skill/blob/main/CONTRIBUTING.md">Contribute</a></footer>
+</div>
+</body>
+</html>
