@@ -4,6 +4,10 @@
 
 *Built by **AIMM Consulting LLP***
 
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![Claude Skill](https://img.shields.io/badge/Claude-Skill-D97757)](.claude/skills/aimm-career-ops/SKILL.md)
+[![PRs Welcome](https://img.shields.io/badge/PRs-welcome-brightgreen.svg)](CONTRIBUTING.md)
+
 Stop rewriting your resume from scratch for every application. AIMM Career Ops turns Claude into a career coach, resume writer, and application manager — all grounded in *your* real experience, never invented.
 
 ---
@@ -61,6 +65,16 @@ Draft a LinkedIn message to the hiring manager
 
 ---
 
+## See it in action
+
+A fictional candidate, a sample job description, and the fit evaluation the skill produced:
+
+- 📄 [Sample resume](examples/sample-resume.md)
+- 💼 [Sample job description](examples/sample-jd.md)
+- 🔍 [Fit evaluation output: 7/10, Go](examples/fit-evaluation.md)
+
+---
+
 ## What your workspace looks like
 
 ```
@@ -85,7 +99,11 @@ your-project/
 
 ## Contributing
 
-Ideas, issues, and pull requests are welcome. If AIMM Career Ops helped you land an interview, give the repo a ⭐ so others can find it.
+Ideas, issues, and pull requests are welcome. See [CONTRIBUTING.md](CONTRIBUTING.md). If AIMM Career Ops helped you land an interview, give the repo a ⭐ so others can find it.
+
+## License
+
+[MIT](LICENSE) © 2026 AIMM Consulting LLP
 
 ---
 
