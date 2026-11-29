@@ -2,6 +2,8 @@
 
 **Your AI job-search operations team, packaged as one Claude skill.**
 
+*Built by **AIMM Consulting LLP***
+
 Stop rewriting your resume from scratch for every application. AIMM Career Ops turns Claude into a career coach, resume writer, and application manager — all grounded in *your* real experience, never invented.
 
 ---
@@ -84,3 +86,11 @@ your-project/
 ## Contributing
 
 Ideas, issues, and pull requests are welcome. If AIMM Career Ops helped you land an interview, give the repo a ⭐ so others can find it.
+
+---
+
+## About AIMM Consulting LLP
+
+AIMM Career Ops is created and maintained by **AIMM Consulting LLP**.
+
+📧 Questions, custom career-ops setups, or partnerships: [info@aimmconsulting.in](mailto:info@aimmconsulting.in)
